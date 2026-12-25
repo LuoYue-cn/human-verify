@@ -1,0 +1,23 @@
+{
+  "name": "human-verify",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Embeddable human verification service, cross-origin iframe SDK, and standalone widget demo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LuoYue-cn/human-verify.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/scripts/start-all.ts",
+    "start:verifier": "node src/verifier/main.ts",
+    "start:widget-demo": "node src/widget-demo/main.ts",
+    "start:flow-demo": "node src/scripts/start-flow-demo.ts",
+    "start:legacy-email": "node src/scripts/start-legacy-email.ts",
+    "start:demo": "node src/demo-app/main.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
